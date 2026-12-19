@@ -8,7 +8,7 @@ Review code in this project against its conventions. Do not edit any file.
 
 Target: $ARGUMENTS
 
-If the target above is empty, review what this branch changes: `git diff main...HEAD`, `git diff HEAD` and untracked files from `git status`. If nothing under `server.js`, `routes/`, `db/`, `tests/` or `docs/` changed, say so and stop. If a path is given, review every endpoint it defines or uses.
+If the target above is empty, review what this branch changes: `git diff main...HEAD` (use `origin/main...HEAD` if there is no local `main`), `git diff HEAD` and untracked files from `git status`. If nothing under `server.js`, `routes/`, `db/`, `tests/` or `docs/` changed, say so and stop. If a path is given, review every endpoint it defines or uses.
 
 Checklist:
 1. One route file per resource, mounted in `server.js`.
